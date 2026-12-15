@@ -1,0 +1,652 @@
+[
+  {
+    "title": "Daemon X Machina: Titanic Scion",
+    "month": "2026-04",
+    "expiration": "2027-01-05",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Daemon+X+Machina%3A+Titanic+Scion",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1342490/header.jpg"
+  },
+  {
+    "title": "Construction Simulator",
+    "month": "2026-06",
+    "expiration": "2027-01-07",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Construction+Simulator",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1273400/header.jpg"
+  },
+  {
+    "title": "Police Simulator: Patrol Officers",
+    "month": "2026-07",
+    "expiration": "2027-02-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Police+Simulator%3A+Patrol+Officers",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/997010/header.jpg"
+  },
+  {
+    "title": "Conquest Dark",
+    "month": "2026-08",
+    "expiration": "2027-03-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Conquest+Dark",
+    "artwork": null
+  },
+  {
+    "title": "Dark Envoy",
+    "month": "2026-08",
+    "expiration": "2027-03-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Dark+Envoy",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/945770/header.jpg"
+  },
+  {
+    "title": "Dead Cells",
+    "month": "2026-08",
+    "expiration": "2027-03-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Dead+Cells",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/588650/header.jpg"
+  },
+  {
+    "title": "Decktamer",
+    "month": "2026-08",
+    "expiration": "2027-03-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Decktamer",
+    "artwork": null
+  },
+  {
+    "title": "Gatekeeper",
+    "month": "2026-08",
+    "expiration": "2027-03-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Gatekeeper",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2106670/header.jpg"
+  },
+  {
+    "title": "Like a Dragon: Infinite Wealth",
+    "month": "2026-08",
+    "expiration": "2027-03-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Like+a+Dragon%3A+Infinite+Wealth",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2072450/header.jpg"
+  },
+  {
+    "title": "Pile Up!",
+    "month": "2026-08",
+    "expiration": "2027-03-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Pile+Up%21",
+    "artwork": null
+  },
+  {
+    "title": "Teenage Mutant Ninja Turtles: Shredder's Revenge - Ultimate Edition",
+    "month": "2026-08",
+    "expiration": "2027-03-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Teenage+Mutant+Ninja+Turtles%3A+Shredder%27s+Revenge+-+Ultimate+Edition",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1361510/header.jpg"
+  },
+  {
+    "title": "The Bad Seed DLC",
+    "month": "2026-08",
+    "expiration": "2027-03-01",
+    "type": "DLC",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Dead+Cells+The+Bad+Seed",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1204130/header.jpg"
+  },
+  {
+    "title": "Big Helmet Heroes",
+    "month": "2026-02",
+    "expiration": "2027-03-03",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Big+Helmet+Heroes",
+    "artwork": null
+  },
+  {
+    "title": "Core Keeper",
+    "month": "2026-02",
+    "expiration": "2027-03-03",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Core+Keeper",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1621690/header.jpg"
+  },
+  {
+    "title": "Ballionaire",
+    "month": "2026-09",
+    "expiration": "2027-04-06",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Ballionaire",
+    "artwork": null
+  },
+  {
+    "title": "Frostpunk 2",
+    "month": "2026-09",
+    "expiration": "2027-04-06",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Frostpunk+2",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1601580/header.jpg"
+  },
+  {
+    "title": "GUNTOUCHABLES",
+    "month": "2026-09",
+    "expiration": "2027-04-06",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=GUNTOUCHABLES",
+    "artwork": null
+  },
+  {
+    "title": "Keylocker: Turn Based Cyberpunk Action",
+    "month": "2026-09",
+    "expiration": "2027-04-06",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Keylocker%3A+Turn+Based+Cyberpunk+Action",
+    "artwork": null
+  },
+  {
+    "title": "Pocket Mirror ~ GoldenerTraum",
+    "month": "2026-09",
+    "expiration": "2027-04-06",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Pocket+Mirror+~+GoldenerTraum",
+    "artwork": null
+  },
+  {
+    "title": "SONIC X SHADOW GENERATIONS",
+    "month": "2026-09",
+    "expiration": "2027-04-06",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=SONIC+X+SHADOW+GENERATIONS",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2513280/header.jpg"
+  },
+  {
+    "title": "Urban Jungle",
+    "month": "2026-09",
+    "expiration": "2027-04-06",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Urban+Jungle",
+    "artwork": null
+  },
+  {
+    "title": "Voidtrain",
+    "month": "2026-09",
+    "expiration": "2027-04-06",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Voidtrain",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1159690/header.jpg"
+  },
+  {
+    "title": "Bread & Fred",
+    "month": "2026-03",
+    "expiration": "2027-04-07",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Bread+%26+Fred",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1607680/header.jpg"
+  },
+  {
+    "title": "Chants of Sennaar",
+    "month": "2026-03",
+    "expiration": "2027-04-07",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Chants+of+Sennaar",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1931770/header.jpg"
+  },
+  {
+    "title": "Hard West 2",
+    "month": "2026-03",
+    "expiration": "2027-04-07",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Hard+West+2",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1282410/header.jpg"
+  },
+  {
+    "title": "Zero Hour",
+    "month": "2026-03",
+    "expiration": "2027-04-07",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Zero+Hour",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1359090/header.jpg"
+  },
+  {
+    "title": "Asgard's Fall — Viking Survivors",
+    "month": "2026-10",
+    "expiration": "2027-05-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Asgard%27s+Fall+%E2%80%94+Viking+Survivors",
+    "artwork": null
+  },
+  {
+    "title": "Cataclismo",
+    "month": "2026-10",
+    "expiration": "2027-05-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Cataclismo",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422440/header.jpg"
+  },
+  {
+    "title": "Deep Rock Galactic: Survivor",
+    "month": "2026-10",
+    "expiration": "2027-05-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Deep+Rock+Galactic%3A+Survivor",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2321470/header.jpg"
+  },
+  {
+    "title": "Dungeons and Degenerate Gamblers",
+    "month": "2026-10",
+    "expiration": "2027-05-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Dungeons+and+Degenerate+Gamblers",
+    "artwork": null
+  },
+  {
+    "title": "Like a Dragon: Pirate in Hawaii",
+    "month": "2026-10",
+    "expiration": "2027-05-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Like+a+Dragon%3A+Pirate+in+Hawaii",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/3061810/header.jpg"
+  },
+  {
+    "title": "Prince of Persia: The Lost Crown",
+    "month": "2026-10",
+    "expiration": "2027-05-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Prince+of+Persia%3A+The+Lost+Crown",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2751000/header.jpg"
+  },
+  {
+    "title": "Psychonauts 2",
+    "month": "2026-10",
+    "expiration": "2027-05-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Psychonauts+2",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/607080/header.jpg"
+  },
+  {
+    "title": "Toy Shire",
+    "month": "2026-10",
+    "expiration": "2027-05-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Toy+Shire",
+    "artwork": null
+  },
+  {
+    "title": "Buddy Simulator 1984",
+    "month": "2026-04",
+    "expiration": "2027-05-05",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Buddy+Simulator+1984",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1269950/header.jpg"
+  },
+  {
+    "title": "LOTR: Return to Moria",
+    "month": "2026-04",
+    "expiration": "2027-05-05",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=LOTR%3A+Return+to+Moria",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2933130/header.jpg"
+  },
+  {
+    "title": "Planet of Lana",
+    "month": "2026-04",
+    "expiration": "2027-05-05",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Planet+of+Lana",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1608230/header.jpg"
+  },
+  {
+    "title": "The Procession of Calvary",
+    "month": "2026-04",
+    "expiration": "2027-05-05",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=The+Procession+of+Calvary",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1071130/header.jpg"
+  },
+  {
+    "title": "Crisol: Theatre of Idols",
+    "month": "2026-11",
+    "expiration": "2027-06-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Crisol%3A+Theatre+of+Idols",
+    "artwork": null
+  },
+  {
+    "title": "Dysmantle",
+    "month": "2026-11",
+    "expiration": "2027-06-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Dysmantle",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/846770/header.jpg"
+  },
+  {
+    "title": "Mafia: The Old Country",
+    "month": "2026-11",
+    "expiration": "2027-06-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Mafia%3A+The+Old+Country",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1941540/header.jpg"
+  },
+  {
+    "title": "Mafia: The Old Country - Gatto Nero Pack",
+    "month": "2026-11",
+    "expiration": "2027-06-01",
+    "type": "DLC",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Mafia%3A+The+Old+Country+-+Gatto+Nero+Pack",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1941540/header.jpg"
+  },
+  {
+    "title": "Mafia: The Old Country - Padrino Pack",
+    "month": "2026-11",
+    "expiration": "2027-06-01",
+    "type": "DLC",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Mafia%3A+The+Old+Country+-+Padrino+Pack",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1941540/header.jpg"
+  },
+  {
+    "title": "Shinobi: Art of Vengeance",
+    "month": "2026-11",
+    "expiration": "2027-06-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Shinobi%3A+Art+of+Vengeance",
+    "artwork": null
+  },
+  {
+    "title": "Space Haven",
+    "month": "2026-11",
+    "expiration": "2027-06-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Space+Haven",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/979110/header.jpg"
+  },
+  {
+    "title": "Squeakross: Home Squeak Home",
+    "month": "2026-11",
+    "expiration": "2027-06-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Squeakross%3A+Home+Squeak+Home",
+    "artwork": null
+  },
+  {
+    "title": "The Outer Worlds 2",
+    "month": "2026-11",
+    "expiration": "2027-06-01",
+    "type": "Game / edition",
+    "platform": "Epic Games Store",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=The+Outer+Worlds+2",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1449110/header.jpg"
+  },
+  {
+    "title": "Yakuza 6: Song of Life",
+    "month": "2026-11",
+    "expiration": "2027-06-01",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Yakuza+6%3A+Song+of+Life",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1388590/header.jpg"
+  },
+  {
+    "title": "Crysis 3 Remastered",
+    "month": "2026-05",
+    "expiration": "2027-06-02",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Crysis+3+Remastered",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2096610/header.jpg"
+  },
+  {
+    "title": "Cubic Odyssey",
+    "month": "2026-05",
+    "expiration": "2027-06-02",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Cubic+Odyssey",
+    "artwork": null
+  },
+  {
+    "title": "Mini Settlers",
+    "month": "2026-05",
+    "expiration": "2027-06-02",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Mini+Settlers",
+    "artwork": null
+  },
+  {
+    "title": "Nordhold",
+    "month": "2026-05",
+    "expiration": "2027-06-02",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Nordhold",
+    "artwork": null
+  },
+  {
+    "title": "Rogue Waters",
+    "month": "2026-05",
+    "expiration": "2027-06-02",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Rogue+Waters",
+    "artwork": null
+  },
+  {
+    "title": "Citizen Sleeper 2: Starward Vector",
+    "month": "2026-06",
+    "expiration": "2027-07-07",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Citizen+Sleeper+2%3A+Starward+Vector",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2442460/header.jpg"
+  },
+  {
+    "title": "Hell Clock",
+    "month": "2026-06",
+    "expiration": "2027-07-07",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Hell+Clock",
+    "artwork": null
+  },
+  {
+    "title": "INDIKA",
+    "month": "2026-06",
+    "expiration": "2027-07-07",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=INDIKA",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1373960/header.jpg"
+  },
+  {
+    "title": "Life is Strange: Double Exposure",
+    "month": "2026-06",
+    "expiration": "2027-07-07",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Life+is+Strange%3A+Double+Exposure",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1874000/header.jpg"
+  },
+  {
+    "title": "Overlooting",
+    "month": "2026-06",
+    "expiration": "2027-07-07",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Overlooting",
+    "artwork": null
+  },
+  {
+    "title": "The Riftbreaker",
+    "month": "2026-06",
+    "expiration": "2027-07-07",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=The+Riftbreaker",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/780310/header.jpg"
+  },
+  {
+    "title": "Dicefolk",
+    "month": "2026-07",
+    "expiration": "2027-08-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Dicefolk",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1996430/header.jpg"
+  },
+  {
+    "title": "Neon White",
+    "month": "2026-07",
+    "expiration": "2027-08-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Neon+White",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1533420/header.jpg"
+  },
+  {
+    "title": "Our Adventurer Guild",
+    "month": "2026-07",
+    "expiration": "2027-08-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Our+Adventurer+Guild",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2026000/header.jpg"
+  },
+  {
+    "title": "Sea of Stars: Sunset Edition",
+    "month": "2026-07",
+    "expiration": "2027-08-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Sea+of+Stars%3A+Sunset+Edition",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/1244090/header.jpg"
+  },
+  {
+    "title": "Sledders",
+    "month": "2026-07",
+    "expiration": "2027-08-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Sledders",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/2486740/header.jpg"
+  },
+  {
+    "title": "Tunic",
+    "month": "2026-07",
+    "expiration": "2027-08-04",
+    "type": "Game / edition",
+    "platform": "Steam",
+    "status": "Available",
+    "store": "https://store.steampowered.com/search/?term=Tunic",
+    "artwork": "https://cdn.cloudflare.steamstatic.com/steam/apps/553420/header.jpg"
+  }
+]
